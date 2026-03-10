@@ -1,3 +1,5 @@
-{"timestamp": "10:49:56.911", "elapsed_s": 1, "frame": 60, "screen_size": [941, 508]}
-{"timestamp": "10:49:57.875", "elapsed_s": 2, "frame": 120, "screen_size": [941, 508]}
-{"timestamp": "10:49:58.837", "elapsed_s": 3, "frame": 180, "screen_size": [941, 508]}
+{"timestamp": "11:37:35.015", "elapsed_s": 1, "frame": 60, "screen_size": [941, 1030], "player": {"type": "Player", "pos": [640.0, 360.0], "vel": [0.0, 0.0], "rad": 20, "rot": 0}}
+{"timestamp": "11:37:35.980", "elapsed_s": 2, "frame": 120, "screen_size": [941, 1030], "player": {"type": "Player", "pos": [640.0, 360.0], "vel": [0.0, 0.0], "rad": 20, "rot": 0}}
+{"timestamp": "11:37:36.944", "elapsed_s": 3, "frame": 180, "screen_size": [941, 1030], "player": {"type": "Player", "pos": [640.0, 360.0], "vel": [0.0, 0.0], "rad": 20, "rot": 0}}
+{"timestamp": "11:37:37.914", "elapsed_s": 4, "frame": 240, "screen_size": [941, 1030], "player": {"type": "Player", "pos": [640.0, 360.0], "vel": [0.0, 0.0], "rad": 20, "rot": 0}}
+{"timestamp": "11:37:38.877", "elapsed_s": 5, "frame": 300, "screen_size": [941, 1030], "player": {"type": "Player", "pos": [640.0, 360.0], "vel": [0.0, 0.0], "rad": 20, "rot": 0}}
